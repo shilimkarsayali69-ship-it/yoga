@@ -1,0 +1,754 @@
+/* Custom CSS for YOGALAX Landing Page */
+
+/* Base Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* --- 1. Navigation & Button Styles (unchanged) --- */
+
+.custom-nav-border { border-bottom: 1px solid #eee; }
+.logo-text { color: #495057; }
+.nav-link { color: #495057; }
+.contact-link { color: #e04e7b; font-weight: 600; }
+.custom-offcanvas-header { background-color: #f8f9fa; border-bottom: 1px solid #eee; }
+
+
+/* YOGA HERO SECTION */
+.yoga-hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to right, #fdf1f6, #fbe8f1);
+  padding: 80px 0;
+}
+
+/* CONTENT */
+.hero-content h1 {
+  font-size: 56px;
+  font-weight: 300;
+  line-height: 1.2;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 35px;
+}
+
+/* BUTTON */
+.hero-btn {
+  display: inline-block;
+  padding: 14px 34px;
+  background: #d67ab1;
+  color: #fff;
+  border-radius: 30px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #bf5c9a;
+  color: #fff;
+}
+
+/* IMAGE */
+.hero-image img {
+  max-width: 420px;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+  .hero-content h1 {
+    font-size: 44px;
+  }
+
+  .hero-image img {
+    max-width: 340px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .yoga-hero {
+    text-align: center;
+    padding: 60px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-image {
+    margin-top: 40px;
+  }
+}
+
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+}
+
+/* SECTION */
+.yoga-info {
+  padding: 80px 0;
+}
+
+/* IMAGE */
+.image-col {
+  text-align: center;
+}
+
+.yoga-img {
+  max-height: 500px;
+}
+
+/* CONTENT */
+.content-col h2 {
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.desc {
+  color: #999;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* LIST */
+.yoga-list {
+  list-style: none;
+  padding: 0;
+}
+
+.yoga-list li {
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 18px;
+  font-size: 1rem;
+  color: #e38bb5;
+}
+
+.yoga-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  background-color: #e38bb5;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 22px;
+  font-size: 0.8rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Tablet */
+@media (max-width: 991px) {
+  .content-col h2 {
+    font-size: 1.9rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .yoga-info {
+    padding: 50px 0;
+  }
+
+  .content-col {
+    margin-top: 30px;
+  }
+
+  .content-col h2 {
+    font-size: 1.7rem;
+    text-align: center;
+  }
+
+  .desc {
+    text-align: center;
+  }
+
+  .yoga-list {
+    margin-top: 20px;
+  }
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #ffffff;
+}
+
+/* SECTION */
+.features-section {
+  padding: 100px 0;
+}
+
+/* FEATURE BOX */
+.feature-box h4 {
+  font-size: 1.15rem;
+  margin: 20px 0 15px;
+  font-weight: 500;
+}
+
+.feature-box p {
+  font-size: 0.95rem;
+  color: #999;
+  line-height: 1.7;
+}
+
+/* ICON */
+.icon-circle {
+  width: 100px;
+  height: 100px;
+  background: #f9eef4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.icon-circle i {
+  font-size: 40px;
+  color: #e38bb5;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Tablet */
+@media (max-width: 991px) {
+  .features-section {
+    padding: 70px 0;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .feature-box p {
+    padding: 0 15px;
+  }
+}
+
+/* Section Styling */
+.yoga-classes {
+  background: #ffffff;
+}
+
+.section-subtitle {
+  color: #e83e8c;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 300;
+}
+
+/* Cards */
+.yoga-card {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.yoga-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Center Highlight Card */
+.yoga-highlight {
+  background: #f2c6da;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.highlight-content h4 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.highlight-content p {
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .yoga-card {
+    height: 240px;
+  }
+}
+
+/* Section */
+.membership-section {
+  background: #ffffff;
+}
+
+/* Titles */
+.section-small-title {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #b3b3b3;
+}
+
+.section-main-title {
+  font-size: 40px;
+  font-weight: 300;
+  margin-top: 10px;
+}
+
+/* Card */
+.membership-card {
+  background: #fff;
+  padding: 45px 35px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.membership-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Active Card */
+.membership-card.active {
+  box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+}
+
+/* Card Content */
+.card-title {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.card-price {
+  font-size: 48px;
+  color: #d291bc;
+  font-weight: 300;
+}
+
+.card-duration {
+  display: block;
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 25px;
+}
+
+.card-feature-title {
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+/* List */
+.membership-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.membership-card ul li {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+/* Button */
+.card-btn {
+  background: #d291bc;
+  color: #fff;
+  padding: 10px 32px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-radius: 0;
+  text-transform: uppercase;
+}
+
+.card-btn:hover {
+  background: #b76fa3;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-main-title {
+    font-size: 30px;
+  }
+
+  .card-price {
+    font-size: 40px;
+  }
+}
+
+
+/* Section */
+.testimonial-section {
+  background: #ffffff;
+}
+
+/* Titles */
+.section-small-title {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #b3b3b3;
+}
+
+.section-main-title {
+  font-size: 40px;
+  font-weight: 300;
+}
+
+/* Testimonial Box */
+.testimonial-box {
+  padding: 20px;
+}
+
+.quote {
+  width: 36px;
+  height: 36px;
+  background: #d291bc;
+  color: #fff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.testimonial-box p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* User */
+.testimonial-box img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.testimonial-box h6 {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.role {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Dots */
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #ddd;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 5px;
+}
+
+.dot.active {
+  background: #d291bc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-main-title {
+    font-size: 30px;
+  }
+}
+
+.stats-section {
+  background: linear-gradient(
+      rgba(214, 155, 195, 0.9),
+      rgba(214, 155, 195, 0.9)
+    ),
+    url("https://preview.colorlib.com/theme/yogalax/images/bg_3.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0;
+  color: #fff;
+}
+
+.stats-section h2 {
+  font-size: 42px;
+  font-weight: 300;
+  margin-bottom: 8px;
+}
+
+.stats-section p {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #f8f8f8;
+  margin-bottom: 0;
+}
+
+.stats-image {
+  background: url("https://preview.colorlib.com/theme/yogalax/images/about.jpg")
+    no-repeat center;
+  background-size: cover;
+  height: 260px;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .stats-section {
+    padding: 60px 0;
+  }
+
+  .stats-section h2 {
+    font-size: 32px;
+  }
+}
+
+/* Section Heading */
+.section-subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #d291bc;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 300;
+}
+
+/* Blog Cards */
+.blog-card {
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 25px;
+}
+
+.blog-date {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.blog-date .day {
+  font-size: 34px;
+  color: #d291bc;
+  margin-right: 10px;
+}
+
+.blog-date .month {
+  font-size: 12px;
+  color: #999;
+  line-height: 1.4;
+}
+
+.blog-content h5 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.blog-content p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .blog-card img {
+    height: 200px;
+  }
+}
+/* Section Heading */
+.section-subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #d291bc;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 300;
+}
+
+/* Gallery */
+.gallery-item {
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Hover effect (CSS only) */
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .gallery-item img {
+    height: 200px;
+  }
+}
+
+
+.footer-section {
+  background-color: #d69bc3;
+  padding: 60px 0 30px;
+  color: #fff;
+}
+
+.footer-logo {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.footer-address {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin: 0 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 20px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 50px 0 25px;
+  }
+
+  .footer-logo {
+    font-size: 20px;
+  }
+}
+.hero-section {
+  background: linear-gradient(to right, #f6e6ef 50%, #ffffff 50%);
+  padding: 100px 0;
+}
+
+.hero-title {
+  font-size: 42px;
+  font-weight: 300;
+  color: #000;
+  line-height: 1.3;
+}
+
+.hero-text {
+  font-size: 15px;
+  color: #777;
+  margin: 20px 0;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #d69bc3;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero-btn:hover {
+  background-color: #c487b0;
+  color: #fff;
+}
+
+.hero-img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 34px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-section {
+    background: #f6e6ef;
+    padding: 70px 0;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+}
+
